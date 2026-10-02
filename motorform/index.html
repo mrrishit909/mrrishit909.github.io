@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motorform — Vehicles in another dimension</title>
+<meta name="description" content="Find real vehicle models and explore their form in an immersive, scroll-driven 3D studio.">
+<meta name="theme-color" content="#101110">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d9ff64'/%3E%3Cpath d='M6 23V9h5l5 8 5-8h5v14h-5v-7l-5 7-5-7v7z' fill='%23101110'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://static.sketchfab.com/api/sketchfab-viewer-1.12.1.js"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><a class="brand" href="#top" aria-label="Motorform home"><span class="mark">m</span>motorform<span class="brand-dot">®</span></a><nav aria-label="Main navigation"><a href="#search">The collection</a><a href="#experience">3D studio <span>↗</span></a></nav><span class="edition">AN EXPLORATION OF FORM / 001</span></header>
+<main id="top">
+<section class="intro" id="search">
+<div class="eyebrow"><span class="tiny-cross">✳</span> BUILT TO BE EXPLORED</div>
+<div class="intro-row"><h1>Every vehicle.<br><em>A new perspective.</em></h1><p>Find your next obsession. <br>Enter a vehicle. Discover its form. <br>Scroll into the third dimension.</p></div>
+<form id="search-form" role="search"><label class="sr-only" for="vehicle">Vehicle make and model</label><span class="search-icon" aria-hidden="true">⌕</span><input id="vehicle" type="search" name="vehicle" placeholder="Try Porsche 911, Ducati Panigale, Boeing 747…" maxlength="100" autocomplete="off" required><button type="submit" id="search-button">Find a vehicle <span aria-hidden="true">↗</span></button></form>
+<div class="search-meta"><div class="suggestions"><span>QUICK PICKS</span><button data-query="Porsche 911">Porsche 911</button><button data-query="Lamborghini Aventador">Lamborghini Aventador</button><button data-query="Ducati Panigale">Ducati Panigale</button></div><span class="library-note">Real models. Independent creators.</span></div>
+<div id="results-region" hidden><div class="results-heading"><h2 id="results-title">Matching models</h2><button id="close-results" class="text-button">Close results ×</button></div><p id="search-status" role="status" aria-live="polite"></p><div id="results" class="results"></div></div>
+</section>
+<section id="experience" class="experience" aria-label="Scroll-driven vehicle studio">
+<div class="studio">
+<div class="studio-top"><span class="eyebrow"><span class="live-dot"></span> THE FORM LAB</span><span id="model-counter">01 / FEATURED MODEL</span></div>
+<div class="model-heading"><div><span class="overline" id="model-category">SELECTED VEHICLE</span><h2 id="model-title">Porsche 911</h2><p id="model-subtitle">Carrera 4S · by Lionsharp Studios</p></div><span class="dimension-label" aria-hidden="true">3D</span></div>
+<div class="visual">
+<img id="model-poster" src="https://media.sketchfab.com/models/d01b254483794de3819786d93e0e1ebf/thumbnails/f28bf7eb32e646019bbaf886ff705679/3703397e693c47b2a66894bfb2ae7ea0.jpeg" alt="Porsche 911 Carrera 4S model by Lionsharp Studios">
+<div class="poster-shade"></div><div class="grid-floor" aria-hidden="true"></div>
+<div id="viewer-wrap"><iframe id="viewer" title="Interactive 3D vehicle model" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe></div>
+<div id="loading" class="loading" hidden><span class="spinner"></span><span>Opening the 3D studio…</span></div>
+<div id="viewer-error" class="viewer-error" hidden><p>The 3D viewer couldn’t load.</p><button id="retry-viewer">Try again</button><a id="fallback-link" href="https://sketchfab.com/3d-models/d01b254483794de3819786d93e0e1ebf" target="_blank" rel="noopener noreferrer">View on Sketchfab ↗</a></div>
+<span class="corner top-left" aria-hidden="true"></span><span class="corner bottom-right" aria-hidden="true"></span>
+<button id="enter-studio" class="enter-studio">Explore in 3D <span aria-hidden="true">↗</span></button>
+<div class="scroll-cue" id="scroll-cue"><span class="scroll-line"></span> SCROLL TO REVEAL</div>
+</div>
+<div class="studio-bottom"><div><span class="stage-index" id="stage-index">01</span><div><strong id="stage-title">The silhouette</strong><p id="stage-description">A familiar shape. A different dimension.</p></div></div><div class="studio-controls"><button id="reset-view" disabled>Reset view</button><button id="interact" disabled aria-pressed="false">Take control</button></div></div>
+<div class="progress-track"><span id="progress"></span></div>
+<div class="studio-footnote"><span id="viewer-status" role="status">Scroll down to load and reveal the model</span><a id="credit" href="https://sketchfab.com/3d-models/d01b254483794de3819786d93e0e1ebf" target="_blank" rel="noopener noreferrer">Model by Lionsharp Studios · Sketchfab ↗</a></div>
+</div>
+</section>
+<section class="end-note"><span class="eyebrow">LOOK CLOSER. GO FURTHER.</span><h2>There’s more to it<br>than meets the road.</h2><a class="back-search" href="#search">Explore another vehicle <span>↗</span></a><p>Search the Sketchfab community library for cars, motorcycles, aircraft, and more. These are existing creator-made models, not newly generated replicas. Availability, detail, and accuracy vary by model.</p></section>
+</main>
+<footer><a class="brand" href="#top">motorform<span class="brand-dot">®</span></a><span>DESIGNED FOR THE CURIOUS.</span><span>3D models belong to their respective creators.</span></footer>
+<noscript><p class="noscript">Enable JavaScript to search vehicles and open interactive 3D models.</p></noscript>
+</body></html>
